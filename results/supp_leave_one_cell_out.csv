@@ -1,0 +1,17 @@
+held_out,model,MAE,RMSE,R2
+B0005,Baseline (mean),8.561,9.513,-0.004
+B0005,Linear Regression,7.010,7.278,0.412
+B0005,SVR (RBF),1.648,2.024,0.955
+B0005,Random Forest,1.559,2.021,0.955
+B0006,Baseline (mean),11.349,12.785,-0.035
+B0006,Linear Regression,5.936,8.899,0.498
+B0006,SVR (RBF),3.888,4.328,0.881
+B0006,Random Forest,3.400,4.144,0.891
+B0007,Baseline (mean),7.430,9.087,-0.283
+B0007,Linear Regression,44.894,44.973,-30.418
+B0007,SVR (RBF),10.261,12.066,-1.262
+B0007,Random Forest,1.220,1.632,0.959
+B0018,Baseline (mean),7.034,7.861,-0.038
+B0018,Linear Regression,7.550,8.025,-0.082
+B0018,SVR (RBF),3.936,4.176,0.707
+B0018,Random Forest,3.230,3.458,0.799

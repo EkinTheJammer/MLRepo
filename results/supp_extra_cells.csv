@@ -1,0 +1,13 @@
+cell,condition,cycles,soh_min,soh_max,model,MAE,RMSE,R2,bias
+B0036,"24 C, 2 A (same as training)",197,50.1,122.2,Baseline (mean),5.929,7.387,-1.325,5.577
+B0036,"24 C, 2 A (same as training)",197,50.1,122.2,Linear Regression,9.141,13.528,-6.798,-9.059
+B0036,"24 C, 2 A (same as training)",197,50.1,122.2,SVR (RBF),1.533,3.333,0.527,-0.529
+B0036,"24 C, 2 A (same as training)",197,50.1,122.2,Random Forest,2.415,4.430,0.164,1.353
+B0055,"4 C, 2 A (cold)",102,39.9,66.0,Baseline (mean),25.829,26.064,-54.705,-25.829
+B0055,"4 C, 2 A (cold)",102,39.9,66.0,Linear Regression,18.092,22.516,-40.570,-16.108
+B0055,"4 C, 2 A (cold)",102,39.9,66.0,SVR (RBF),11.469,13.349,-13.611,-11.469
+B0055,"4 C, 2 A (cold)",102,39.9,66.0,Random Forest,12.248,13.211,-13.311,-12.042
+B0056,"4 C, 2 A (cold)",102,39.3,67.2,Baseline (mean),20.546,20.809,-38.835,-20.546
+B0056,"4 C, 2 A (cold)",102,39.3,67.2,Linear Regression,19.849,25.616,-59.364,-17.664
+B0056,"4 C, 2 A (cold)",102,39.3,67.2,SVR (RBF),12.880,14.436,-18.171,-12.880
+B0056,"4 C, 2 A (cold)",102,39.3,67.2,Random Forest,8.755,9.634,-7.538,-8.405

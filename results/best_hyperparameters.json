@@ -1,0 +1,6 @@
+{
+  "Baseline (mean)": {},
+  "Linear Regression": {},
+  "SVR (RBF)": {"C": 10, "epsilon": 0.1, "gamma": 0.01},
+  "Random Forest": {"max_depth": 4, "max_features": "sqrt", "min_samples_leaf": 10, "n_estimators": 300}
+}

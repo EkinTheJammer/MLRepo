@@ -1,0 +1,5 @@
+model,MAE,RMSE,R2
+Baseline (mean),7.423,9.074,-0.279
+Linear Regression,3.419,4.135,0.734
+SVR (RBF),7.097,7.941,0.020
+Random Forest,1.390,1.673,0.957

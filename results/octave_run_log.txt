@@ -1,0 +1,65 @@
+warning: function /tmp/final_m/demo.m shadows a core library function
+Cycles kept per cell: B0005 168/168 B0006 168/168 B0007 168/168 B0018 132/132
+
+Tuning on B0007, final test on B0018 (this takes a few minutes)...
+  Baseline (mean)    val RMSE  9.074   test RMSE  7.861
+  Linear Regression  val RMSE  4.135   test RMSE  8.025
+  SVR (RBF)          val RMSE  7.941   test RMSE  4.176
+  Random Forest      val RMSE  1.673   test RMSE  3.458
+
+Leave-one-cell-out check...
+
+Same pipeline without mean current...
+  Baseline (mean)    val RMSE  9.074   test RMSE  7.861
+  Linear Regression  val RMSE  2.617   test RMSE  8.030
+  SVR (RBF)          val RMSE  1.185   test RMSE  2.734
+  Random Forest      val RMSE  1.725   test RMSE  3.492
+
+Extra cells B0036, B0055, B0056...
+
+Learning curves...
+
+Best SVR: C=10 epsilon=0.1 gamma=0.01
+Best RF : trees=300 max_depth=4 max_features=sqrt min_samples_leaf=10
+
+Validation (B0007):
+  model                  MAE    RMSE      R2
+  Baseline (mean)      7.423   9.074  -0.279
+  Linear Regression    3.419   4.135   0.734
+  SVR (RBF)            7.097   7.941   0.020
+  Random Forest        1.390   1.673   0.957
+
+FINAL TEST (B0018):
+  model                  MAE    RMSE      R2
+  Baseline (mean)      7.034   7.861  -0.038
+  Linear Regression    7.550   8.025  -0.082
+  SVR (RBF)            3.936   4.176   0.707
+  Random Forest        3.230   3.458   0.799
+
+Supp. without mean current (B0018):
+  model                  MAE    RMSE      R2
+  Baseline (mean)      7.034   7.861  -0.038
+  Linear Regression    7.555   8.030  -0.083
+  SVR (RBF)            2.558   2.734   0.874
+  Random Forest        3.174   3.492   0.795
+
+Supp. leave-one-cell-out RMSE:
+  model                B0005   B0006   B0007   B0018
+  Baseline (mean)       9.51   12.78    9.09    7.86
+  Linear Regression     7.28    8.90   44.97    8.03
+  SVR (RBF)             2.02    4.33   12.07    4.18
+  Random Forest         2.02    4.14    1.63    3.46
+
+Supp. extra cells, RMSE (models from B0005-B0007, unchanged):
+  model                B0036   B0055   B0056
+  Baseline (mean)       7.39   26.06   20.81
+  Linear Regression    13.53   22.52   25.62
+  SVR (RBF)             3.33   13.35   14.44
+  Random Forest         4.43   13.21    9.63
+
+uses a one-directional pipe and limited information is passed back to the
+will not be reflected in the graphics properties managed by Octave.  For
+example, if the plot window is closed with a mouse click, Octave will not
+
+Figures written to /tmp/final_m/figures
+Done in 541 s. Results are in /tmp/final_m/results
